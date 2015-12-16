@@ -1,1 +1,1 @@
-Its not that I am smarter then others, It is just that I **stay** with the problems longer :)
+Its not that I am smarter then others, It is just that I prefer to **stay** with the problems longer :) - AE the great
